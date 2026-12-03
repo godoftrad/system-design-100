@@ -1,0 +1,16 @@
+syntax = "proto3";
+package user;
+option go_package = "github.com/godoftrad/system-design-100/day06-protobuf/user";
+
+message User {
+  int64 id = 1;
+  string email = 2;
+  repeated string roles = 3;
+  Status status = 4;
+  string name = 5;
+}
+
+enum Status {
+  STATUS_UNSPECIFIED = 0;
+  STATUS_ACTIVE = 1;
+}
